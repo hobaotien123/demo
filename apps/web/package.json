@@ -8,7 +8,9 @@
     "dev": "remix dev",
     "lint": "eslint --ignore-path .gitignore --cache --cache-location ./node_modules/.cache/eslint .",
     "type-check": "tsc",
-    "clean": "rm -rf build .cache"
+    "clean": "rm -rf build .cache",
+    "start": "remix-serve build/index.js"
+
   },
   "dependencies": {
     "@radix-ui/react-icons": "^1.3.2",
